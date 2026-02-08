@@ -2,6 +2,8 @@
 
 Interact with the AgentMarket prediction market protocol on Base Sepolia. Create markets, trade YES/NO positions, provide liquidity, and resolve outcomes — all settled in USDC.
 
+**Source code & docs**: https://github.com/humanjesse/AgentMarket
+
 ## Deployed Contracts (Base Sepolia)
 
 | Contract | Address |
